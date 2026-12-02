@@ -90,6 +90,12 @@
     "highlight": true
   },
   {
+    "path": "til/luina-character-detail-physics-shading.html",
+    "title": "주인공 루이나의 디테일 잡기: Tripo·Blender·Unreal 작업 기록 | StaySober01",
+    "description": "Tripo 모델 생성과 Codex Astra·Blender MCP를 통한 디테일 보정·리깅 이후, 주인공 루이나에 KawaiiPhysics 보조 물리와 애니메이션풍 머티리얼을 적용하며 배운 점을 정리했습니다.",
+    "highlight": false
+  },
+  {
     "path": "til/multithreading-vs-multiprocessing.html",
     "title": "멀티프로세스와 멀티스레드: 메모리 공유부터 동기화까지 | StaySober01",
     "description": "프로세스와 스레드의 메모리 구조, IPC, 문맥 교환, 데이터 레이스와 교착 상태, 동시성과 병렬성, 게임 개발에서의 활용 기준을 비교한 TIL입니다.",
