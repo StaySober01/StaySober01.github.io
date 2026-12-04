@@ -198,6 +198,12 @@
     "highlight": true
   },
   {
+    "path": "til/unreal-gas-heal-three-hit-combo.html",
+    "title": "GAS로 회복 스킬과 3단 콤보 구현하기 | StaySober01",
+    "description": "Unreal Engine GAS로 GA_Heal과 GA_Combo를 구현하며 배운 비용·쿨다운 처리, Ability Task와 태그를 통한 콤보 입력, 타격 판정과 종료 조건을 정리했습니다.",
+    "highlight": false
+  },
+  {
     "path": "til/unreal-interface-delegate-refactoring.html",
     "title": "Unreal 인터페이스와 델리게이트: 요청과 알림 분리하기 | StaySober01",
     "description": "의미 없는 추상화를 걷어내는 리팩터링 기준부터 Unreal 인터페이스와 델리게이트의 역할, 구현, 수명 관리와 선택 기준까지 정리합니다.",
